@@ -35,7 +35,7 @@ namespace CapsLockLite.Plugins.Numpad
 
         public string Id { get { return "com.capslocklite.numpad"; } }
         public string Name { get { return "屏幕数字小键盘"; } }
-        public string Version { get { return "1.0.6"; } }
+        public string Version { get { return "1.0.7"; } }
         public string Author { get { return "CapsLock Lite 社区"; } }
         public string Description { get { return "在鼠标右下方显示 / 隐藏屏幕数字小键盘，支持主题与界面大小设置。"; } }
 

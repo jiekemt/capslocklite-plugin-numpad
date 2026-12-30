@@ -2,11 +2,113 @@
   "schema_version": 1,
   "id": "com.capslocklite.numpad",
   "name": "屏幕数字小键盘",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "author": "CapsLock Lite 社区",
   "description": "在鼠标旁显示可点击的屏幕数字小键盘，支持主题与界面大小设置，窗口置顶且不抢焦点。",
   "license": "MIT",
   "min_host_version": "1.32.1",
-  "source_sha256": "b7180423a8477a5cae3e7b05a25ac0ebc0aae720c8c6c1581ce7ed4415069a1b",
+  "source_sha256": "8a14113377f5fdb822a53ddd67cd9b2cb8ad7e3e84496c3aea982a5509bfa736",
+  "icon": {
+    "viewBox": 64,
+    "stroke": 4.2,
+    "shapes": [
+      {
+        "type": "rect",
+        "x": 14,
+        "y": 8,
+        "w": 36,
+        "h": 48,
+        "r": 9,
+        "paint": "tint"
+      },
+      {
+        "type": "rect",
+        "x": 14,
+        "y": 8,
+        "w": 36,
+        "h": 48,
+        "r": 9,
+        "paint": "stroke"
+      },
+      {
+        "type": "circle",
+        "cx": 24,
+        "cy": 20,
+        "r": 2.4,
+        "paint": "solid"
+      },
+      {
+        "type": "circle",
+        "cx": 32,
+        "cy": 20,
+        "r": 2.4,
+        "paint": "solid"
+      },
+      {
+        "type": "circle",
+        "cx": 40,
+        "cy": 20,
+        "r": 2.4,
+        "paint": "solid"
+      },
+      {
+        "type": "circle",
+        "cx": 24,
+        "cy": 31,
+        "r": 2.4,
+        "paint": "solid"
+      },
+      {
+        "type": "circle",
+        "cx": 32,
+        "cy": 31,
+        "r": 2.4,
+        "paint": "solid"
+      },
+      {
+        "type": "circle",
+        "cx": 40,
+        "cy": 31,
+        "r": 2.4,
+        "paint": "solid"
+      },
+      {
+        "type": "circle",
+        "cx": 24,
+        "cy": 42,
+        "r": 2.4,
+        "paint": "solid"
+      },
+      {
+        "type": "circle",
+        "cx": 32,
+        "cy": 42,
+        "r": 2.4,
+        "paint": "solid"
+      },
+      {
+        "type": "circle",
+        "cx": 40,
+        "cy": 42,
+        "r": 2.4,
+        "paint": "solid"
+      },
+      {
+        "type": "line",
+        "points": [
+          [
+            27,
+            51
+          ],
+          [
+            37,
+            51
+          ]
+        ],
+        "paint": "stroke",
+        "width": 4.2
+      }
+    ]
+  },
   "icon_sha256": "dd48f16bd6364943f043b814f1cef7d51ddb0a5c81fcec0a3f1682ebc3980eab"
 }

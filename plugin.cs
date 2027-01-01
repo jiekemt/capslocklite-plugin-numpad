@@ -1,5 +1,5 @@
 // CapsLock Lite 屏幕数字小键盘插件
-// 版本：1.0.6
+// 版本：1.0.8
 // 适用：支持插件设置契约 v2 的 CapsLock Lite（已在 1.30.7 验证）
 //
 // 一个动作：开关数字小键盘。
@@ -35,7 +35,7 @@ namespace CapsLockLite.Plugins.Numpad
 
         public string Id { get { return "com.capslocklite.numpad"; } }
         public string Name { get { return "屏幕数字小键盘"; } }
-        public string Version { get { return "1.0.7"; } }
+        public string Version { get { return "1.0.8"; } }
         public string Author { get { return "CapsLock Lite 社区"; } }
         public string Description { get { return "在鼠标右下方显示 / 隐藏屏幕数字小键盘，支持主题与界面大小设置。"; } }
 
